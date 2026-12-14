@@ -34,6 +34,7 @@ I turn raw business data into clean models, clear dashboards and decisions peopl
 ### 💼 Experience
 
 **Data Analyst Intern – Knockverse Private Limited (WTMF AI app)** · Hyderabad · Jun–Jul 2025
+
 Analysed app user data and built Power BI dashboards so the team could track user performance and engagement.
 
 ---
